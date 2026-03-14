@@ -1,0 +1,68 @@
+<!--name
+email
+password
+confirm password
+mobile number
+gender
+educational details
+city 
+address
+redirect to login 
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+</head>
+<body>
+    <center>
+        <h2>Registration Form</h2>
+        <form action="./login.html">
+            Name:<br>
+            <input type="text" name="name"><br><br>
+            Email:<br>
+            <input type="email" name="email"><br><br>
+            Password:<br>
+            <input type="password" name="password"><br><br>
+            Confirm Password:<br>
+            <input type="password" name="confirm"><br><br>
+            Mobile Number:<br>
+            <input type="text" name="mobile"><br><br>
+            Gender:<br>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+            <br><br>
+            Educational Details:<br>
+            <select>
+                <option>10th</option>
+                <option>Intermediate</option>
+                <option>Diploma</option>
+                <option>B.Tech</option>
+                <option>M.Tech</option>
+            </select>
+            <br><br>
+            City:<br>
+            <select name="city">
+                <option>Select City</option>
+                <option>Hyderabad</option>
+                <option>Chennai</option>
+                <option>Bangalore</option>
+                <option>Mumbai</option>
+                <option>Delhi</option>
+                <option>Pune</option>
+            </select>
+            <br><br>
+            Address:<br>
+            <textarea rows="4" cols="30"></textarea>
+            <br><br>
+            <input type="submit" value="Register">
+        </form>
+        <br>
+        Already have an account?
+        <a href="./login.html">Login here</a>
+    </center>
+</body>
+</html>
