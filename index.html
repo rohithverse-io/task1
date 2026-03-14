@@ -21,27 +21,28 @@ redirect to login
         <h2>Registration Form</h2>
         <form action="./login.html">
             Name:<br>
-            <input type="text" name="name"><br><br>
+            <input type="text" name="name" placeholder="enter name" required><br><br>
             Email:<br>
-            <input type="email" name="email"><br><br>
+            <input type="email" name="email" placeholder="enter email" required><br><br>
             Password:<br>
-            <input type="password" name="password"><br><br>
+            <input type="password" name="password" placeholder="enter password" required><br><br>
             Confirm Password:<br>
-            <input type="password" name="confirm"><br><br>
+            <input type="password" name="confirm" placeholder="confirm password" required><br><br>
             Mobile Number:<br>
-            <input type="text" name="mobile"><br><br>
+            <input type="text" name="mobile" placeholder="enter mobile number" required><br><br>
             Gender:<br>
-            <input type="radio" name="gender"> Male
-            <input type="radio" name="gender"> Female
-            <input type="radio" name="gender"> Other
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+            <input type="radio" name="gender" value="other"> Other
             <br><br>
             Educational Details:<br>
-            <select>
-                <option>10th</option>
-                <option>Intermediate</option>
-                <option>Diploma</option>
-                <option>B.Tech</option>
-                <option>M.Tech</option>
+            <select name="education" required>
+                <option value="">Select Educational Detail</option>
+                <option value="10th">10th</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="diploma">Diploma</option>
+                <option value="btech">B.Tech</option>
+                <option value="mtech">M.Tech</option>
             </select>
             <br><br>
             City:<br>
